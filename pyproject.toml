@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "LIB52181"
+version = "2026.0"
+description = "Course library of MEC_52181 (École polytechnique): helpers for the exercise notebooks."
+authors = [{name = "Martin Genet"}]
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["LIB52181"]

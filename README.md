@@ -7,7 +7,8 @@ Modules:
 * `LIB52181.generate_images`: generation of synthetic images with `dolfin_warp`.
 * `LIB52181.read_VTU_file`, `LIB52181.write_VTU_file`, `LIB52181.write_XML_file`: file helpers.
 
-It needs the course environment (FEniCS 2019.1, vtk, itkwidgets, `dolfin_warp`), cf. https://gitlab.inria.fr/mgenet/mec-581-repo-2-docker.
+It needs the course environment (FEniCS 2019.1, vtk, itkwidgets, `dolfin_warp`), cf. https://github.com/mgenet/MEC52181_Repo2Docker.
 
-Install: `pip install --no-deps git+https://github.com/mgenet/LIB52181.git`
-Install for development (from a clone): `pip install --no-deps -e .`
+Install:
+* for use: `pip install --no-deps git+https://github.com/mgenet/LIB52181.git`
+* for development (from a clone): `pip install --no-deps -e .`
